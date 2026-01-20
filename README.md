@@ -11,7 +11,9 @@ To set up Python environment and write the first Python script.
 - Took a screenshot of the output
 
 ## Output
-Screenshot of the program output is attached.
+Below is the screenshot of the program execution:
+
+![Program Output](output.png)
 
 ## Conclusion
 This task helped me understand Python basics, file execution, and IDE usage.
